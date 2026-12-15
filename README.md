@@ -80,8 +80,7 @@ implémentation, tests). Mes contributions principales, visibles dans l'historiq
 - les tests unitaires de `Famille` et `Enfant` ont été écrits par mon binôme.
 
 **Démarche collaborative**
-Travail en binôme sur GitLab avec branches (`develop`, branches de tâches par sprint), fusions et résolution de conflits,
-et intégration continue.
+Travail en binôme sur GitLab avec branches (`develop`, branches de tâches par sprint), fusions et résolution de conflits, et intégration continue.
 
 ## Crédits et licence
 
